@@ -1,5 +1,5 @@
 ---
-outline: [1, 4]
+outline: [2, 4]
 ---
 
 # Sender 消息输入框
